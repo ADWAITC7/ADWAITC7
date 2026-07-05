@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Software+Developer;Python+Developer;React.js+Developer;AI+%26+Machine+Learning+Learner;Building+Real-World+Projects" />
 </p>
----
+
 
 ## 👨‍💻 About Me
 
@@ -14,7 +14,7 @@
 - 📚 Practicing Data Structures & Algorithms every day
 - 🎯 Goal: Become an AI Software Engineer
 
----
+
 
 ## 🛠️ Tech Stack
 
@@ -23,7 +23,7 @@
 <img src="https://skillicons.dev/icons?i=python,js,html,css,react,git,github,vscode,mysql"/>
 
 </p>
----
+
 
 ## 📊 GitHub Stats
 
@@ -34,7 +34,6 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADWAITC7&layout=compact&theme=tokyonight"/>
 
 </p>
----
 
 <p align="center">
 
@@ -42,14 +41,14 @@
 
 </p>
 
----
+
 ## 🚀 Current Projects
 
 - 🍎 Fruit Slashing Game (Python + OpenCV)
 - 👟 Shoe Store E-Commerce Website
 - 🎧 Sony Headphones Experience Website
 - 🤖 AI & Machine Learning Projects (Coming Soon)
----
+  
 
 ## 📚 Currently Learning
 
@@ -58,7 +57,7 @@
 - PyTorch
 - Data Structures & Algorithms
 - Backend Development
----
+
 
 ## 📫 Connect With Me
 
@@ -70,7 +69,6 @@
 
 </p>
 
----
 
 ⭐ Thanks for visiting my profile! ⭐
 
