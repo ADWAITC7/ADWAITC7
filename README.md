@@ -1,77 +1,67 @@
-<h1 align="center">Hi 👋, I'm Adwait Chavan</h1>
+# Adwait Chavan
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Software+Developer;Python+Developer;React.js+Developer;AI+%26+Machine+Learning+Learner;Building+Real-World+Projects" />
-</p>
+**Software Developer | AI/ML | Full-Stack**
 
+Pune, India
 
-## 👨‍💻 About Me
+I build practical software projects across **web development, computer vision, and machine learning**.  
+Currently focused on **Python, AI/ML, PyTorch, and data structures**, while building and shipping projects along the way.
 
-- 💻 Software Developer from Pune, India
-- 🐍 Passionate about Python and Backend Development
-- ⚛️ Building modern applications with React.js
-- 🤖 Currently learning AI, Machine Learning & PyTorch
-- 📚 Practicing Data Structures & Algorithms every day
-- 🎯 Goal: Become an AI Software Engineer
+---
 
+## Focus
 
-
-## 🛠️ Tech Stack
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css,react,git,github,vscode,mysql"/>
-
-</p>
-
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ADWAITC7&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADWAITC7&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=ADWAITC7&theme=tokyonight"/>
-
-</p>
-
-
-## 🚀 Current Projects
-
-- 🍎 Fruit Slashing Game (Python + OpenCV)
-- 👟 Shoe Store E-Commerce Website
-- 🎧 Sony Headphones Experience Website
-- 🤖 AI & Machine Learning Projects (Coming Soon)
-  
-
-## 📚 Currently Learning
-
-- Machine Learning
-- Deep Learning
-- PyTorch
+- AI & Machine Learning
+- Computer Vision
+- Python & PyTorch
+- React & Frontend Development
 - Data Structures & Algorithms
-- Backend Development
+- Building and deploying real-world projects
 
+---
 
-## 📫 Connect With Me
+## Projects
 
-<p align="left">
+### Altitude Beverages
+**React · JavaScript · CSS · Vercel**
 
-<a href="https://github.com/ADWAITC7">GitHub</a> •
-<a href="https://www.linkedin.com/in/adwait-chavan-84264628a">LinkedIn</a> •
-<a href="mailto:chavanadwait7@gmail.com">Email</a>
+A modern beverage brand experience focused on immersive visuals, animations, interactive sections, and product presentation.
 
+[Live Demo](https://altitude-beverages.vercel.app/) · [Repository](https://github.com/ADWAITC7/altitude-beverages)
+
+### Mosquito Swat
+**Python · Pygame · OpenCV · MediaPipe**
+
+A webcam-controlled game using real-time hand tracking. Move your hand, perform a swatting gesture, catch mosquitoes, and avoid bees.
+
+[Repository](https://github.com/ADWAITC7/mosquito-swat)
+
+### Sneaker E-Commerce
+**React · JavaScript · CSS**
+
+A modern e-commerce interface for browsing and purchasing sneakers, built with a focus on clean UI and interactive product experiences.
+
+[Live Demo](https://sneaker-ecommerce-eta.vercel.app/)
+
+---
+
+## Tech
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,pytorch,opencv,mysql,git,github,vscode" />
 </p>
 
+---
 
-⭐ Thanks for visiting my profile! ⭐
+## Currently Learning
 
-Always learning. Always building. 🚀
+**Machine Learning → Deep Learning → PyTorch → Computer Vision → Generative AI**
 
+Currently working through the fundamentals and building projects to turn the concepts into actual systems.
+
+---
+
+## Connect
+
+[GitHub](https://github.com/ADWAITC7) · [LinkedIn](https://www.linkedin.com/in/adwait-chavan-84264628a) · [Email](mailto:chavanadwait7@gmail.com)
 
